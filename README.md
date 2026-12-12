@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/738246c3-1e5d-46fb-ba35-c35db9c802a0
 ### Install
 
 ```bash
-git clone https://github.com/zub-bee/zubbee-scheduler.git
+git clone https://github.com/zub-bee/background-job-scheduler.git
 cd zubbee-scheduler
 npm install
 ```
